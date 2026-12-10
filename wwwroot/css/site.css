@@ -1,11 +1,17 @@
 html {
-  font-size: 14px;
+    font-size: 15px;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+    html {
+        font-size: 17px;
+    }
+}
+
+@media (min-width: 1200px) {
+    html {
+        font-size: 18px;
+    }
 }
 
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
@@ -275,11 +281,11 @@ html {
 
 .portada-contenido {
     padding: 2.5rem;
-    max-width: 560px;
+    max-width: 680px;
 }
 /* Versión monocromática clara del logo (permitida por el manual) para fondo oscuro */
 .portada-logo {
-    width: min(320px, 80%);
+    width: min(380px, 80%);
     height: auto;
     margin-bottom: 1.25rem;
     filter: brightness(0) invert(1);
@@ -287,7 +293,7 @@ html {
 
 .portada .portada-lema {
     color: var(--ap-yeso);
-    font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+    font-size: clamp(1.9rem, 4vw, 3.1rem);
     font-style: italic;
     font-weight: 500;
     margin-bottom: .75rem;
@@ -296,7 +302,7 @@ html {
 .portada-texto {
     font-size: 1.05rem;
     opacity: .92;
-    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
 }
 
 @media (max-width: 576px) {
@@ -310,16 +316,18 @@ html {
 }
 
 .seccion {
-    margin-top: 3.5rem;
+    margin-top: 2.5rem;
     scroll-margin-top: 1rem;
 }
 
 .seccion-titulo {
-    margin-bottom: .25rem;
+    font-size: 2.4rem;
+    margin-bottom: .35rem;
 }
 
 .seccion-sub {
     color: var(--ap-tierra);
+    font-size: 1.2rem;
     margin-bottom: 1.5rem;
 }
 
@@ -349,40 +357,74 @@ html {
     }
 
     .coleccion-tarjeta h3 {
-        font-size: 1.5rem;
+        font-size: 1.75rem;
+        margin-bottom: .75rem;
     }
 
     .coleccion-tarjeta p {
-        display: -webkit-box;
-        -webkit-line-clamp: 4;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-        font-size: .95rem;
+        font-size: 1.1rem;
+        line-height: 1.55;
+        margin-bottom: 1rem;
     }
 
 .coleccion-ir {
-    color: var(--ap-ocre);
+    color: #8A5A14; /* ocre oscuro: se lee bien sobre blanco */
+    font-size: 1.1rem;
     font-weight: 700;
+}
+
+/* Textos de las tarjetas de lámparas */
+.lampara-meta {
+    font-size: 1rem;
+    color: var(--ap-tierra);
+}
+
+.lampara-datos {
+    font-size: 1.05rem;
 }
 
 /* Tarjetas de cuadernos */
 .cuaderno-tarjeta {
     height: 100%;
-    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1.5rem;
     text-align: center;
     background: var(--ap-blanco);
-    border: 1px solid var(--ap-arena);
+    border: 1px solid var(--ap-borde, var(--ap-arena));
+    border-top: 4px solid var(--ap-ocre);
     border-radius: .75rem;
 }
 
 .cuaderno-icono {
+    width: 4rem;
+    height: 4rem;
     color: var(--ap-ocre);
-    margin-bottom: .5rem;
+    margin-bottom: .75rem;
 }
 
 .cuaderno-tarjeta h3 {
-    font-size: 1.35rem;
+    font-size: 1.6rem;
+    margin-bottom: .5rem;
 }
+
+.cuaderno-desc {
+    font-size: 1.1rem;
+    color: var(--ap-tierra);
+    margin-bottom: 1.25rem;
+}
+
+.cuaderno-botones {
+    display: flex;
+    gap: .75rem;
+    margin-top: auto;
+    width: 100%;
+}
+
+    .cuaderno-botones .btn {
+        flex: 1 1 0;
+    }
 
 
 /* ===== Navbar fija al hacer scroll ===== */
@@ -686,4 +728,88 @@ body {
     border-left: 4px solid var(--ap-ocre);
     border-radius: .5rem;
     color: var(--ap-gris-oscuro);
+}
+
+/* ===== Cómo funciona ===== */
+.paso-tarjeta {
+    height: 100%;
+    padding: 1.5rem;
+    background: var(--ap-blanco);
+    border: 1px solid var(--ap-borde, var(--ap-arena));
+    border-radius: .75rem;
+}
+
+.paso-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: .75rem;
+    border-radius: 50%;
+    background: var(--ap-azul);
+    color: var(--ap-yeso);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.paso-tarjeta h3 {
+    font-size: 1.5rem;
+    margin-bottom: .5rem;
+}
+
+.paso-tarjeta p {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    margin-bottom: 0;
+}/* ===== Cómo funciona ===== */
+.paso-tarjeta {
+    height: 100%;
+    padding: 1.5rem;
+    background: var(--ap-blanco);
+    border: 1px solid var(--ap-borde, var(--ap-arena));
+    border-radius: .75rem;
+}
+
+.paso-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: .75rem;
+    border-radius: 50%;
+    background: var(--ap-azul);
+    color: var(--ap-yeso);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.paso-tarjeta h3 {
+    font-size: 1.5rem;
+    margin-bottom: .5rem;
+}
+
+.paso-tarjeta p {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    margin-bottom: 0;
+}
+
+/* ===== Legibilidad general ===== */
+:root {
+    --bs-secondary-color: #5A5046; /* gris-marrón más oscuro para textos secundarios */
+}
+
+small,
+.small {
+    font-size: .95rem;
+}
+
+.form-text {
+    font-size: .95rem;
+}
+
+.badge {
+    font-size: .85rem;
 }

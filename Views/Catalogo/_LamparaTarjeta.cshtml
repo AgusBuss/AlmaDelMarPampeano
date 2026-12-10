@@ -53,18 +53,18 @@
 
     <div class="card-body">
         <div class="d-flex justify-content-between align-items-start gap-2">
-            <h3 class="h5 card-title mb-1">@Model.Nombre</h3>
+            <h3 class="h4 card-title mb-1">@Model.Nombre</h3>
             @if (Model.Disponible)
             {
-                <span class="badge bg-success">Disponible</span>
+                <span class="badge bg-success fs-6">Disponible</span>
             }
             else
             {
-                <span class="badge bg-secondary">Pieza no disponible</span>
+                <span class="badge bg-secondary fs-6">Pieza no disponible</span>
             }
         </div>
 
-        <p class="text-muted small mb-2">
+        <p class="lampara-meta mb-2">
             @if (Model.NumeroPieza != null)
             {
                 <text>Pieza N.º @Model.NumeroPieza · </text>
@@ -72,7 +72,7 @@
             @Model.Coleccion?.Nombre
         </p>
 
-        <p class="small mb-2">
+        <p class="lampara-datos mb-2">
             <strong>Campana:</strong> @(Model.MaterialCampana?.Nombre ?? "—")<br />
             <strong>Base:</strong> @(Model.MaterialBase?.TipoMaterial ?? "—")
         </p>
@@ -84,7 +84,7 @@
     </div>
 
     <div class="card-footer bg-transparent d-flex flex-wrap justify-content-between align-items-center gap-2">
-        <span class="fs-5 fw-semibold">$ @Model.Precio.ToString("N2")</span>
+        <span class="fs-4 fw-semibold">$ @Model.Precio.ToString("N2")</span>
         @if (Model.Disponible)
         {
             <a asp-controller="Pedidos" asp-action="Pedir" asp-route-lamparaId="@Model.Id"

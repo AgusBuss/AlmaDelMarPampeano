@@ -18,6 +18,36 @@
     </div>
 </section>
 
+@* ===== CÓMO FUNCIONA ===== *@
+<section id="como-funciona" class="seccion">
+    <h2 class="seccion-titulo">Cómo funciona</h2>
+    <p class="seccion-sub">Pedir tu lámpara es simple, en tres pasos.</p>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="paso-tarjeta">
+                <span class="paso-numero">1</span>
+                <h3>Elegí tu pieza</h3>
+                <p>Mirá las lámparas del catálogo o armá una a medida con tu campana, tu base y tu tipo de luz.</p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="paso-tarjeta">
+                <span class="paso-numero">2</span>
+                <h3>Hacé tu pedido</h3>
+                <p>Ingresás, confirmás el pedido y, si es una pieza del catálogo, queda reservada para vos.</p>
+            </div>
+        </div>
+        <div class="col">
+            <div class="paso-tarjeta">
+                <span class="paso-numero">3</span>
+                <h3>Informá tu pago</h3>
+                <p>Transferís la seña, subís el comprobante y seguís el estado desde Mis pedidos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
 @* ===== 2. COLECCIONES ===== *@
 <section id="colecciones" class="seccion">
     <h2 class="seccion-titulo">Nuestras colecciones</h2>
@@ -84,17 +114,17 @@
             {
                 <div class="col">
                     <div class="cuaderno-tarjeta">
-                        <svg class="cuaderno-icono" viewBox="0 0 24 24" width="40" height="40" fill="none"
+                        <svg class="cuaderno-icono" viewBox="0 0 24 24" fill="none"
                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M6 3h8l4 4v14H6z" />
                             <path d="M14 3v4h4" />
                             <path d="M9 12h6M9 16h6" />
                         </svg>
                         <h3>@c.Nombre</h3>
-                        <p class="text-muted small">Cuaderno en PDF</p>
-                        <div class="d-flex gap-2 justify-content-center">
-                            <a href="@c.RutaCuaderno" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">Ver</a>
-                            <a href="@c.RutaCuaderno" download class="btn btn-sm btn-primary">Descargar</a>
+                        <p class="cuaderno-desc">La historia, los materiales y el origen de las piezas de esta colección.</p>
+                        <div class="cuaderno-botones">
+                            <a href="@c.RutaCuaderno" target="_blank" rel="noopener" class="btn btn-outline-primary">Ver</a>
+                            <a href="@c.RutaCuaderno" download class="btn btn-primary">Descargar PDF</a>
                         </div>
                     </div>
                 </div>
